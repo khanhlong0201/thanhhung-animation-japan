@@ -1,0 +1,56 @@
+/* src/components/public/SocialLinks.module.css */
+.container {
+  width: 100%;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+@media (min-width: 640px) {
+  .container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background-color: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 12px;
+  color: var(--text-primary);
+  font-weight: 500;
+  font-size: 16px;
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+
+.link:hover {
+  background-color: var(--primary);
+  border-color: var(--accent);
+  box-shadow: 0 0 15px rgba(212, 168, 67, 0.3);
+  transform: translateY(-2px);
+}
+
+.link:active {
+  transform: translateY(0) scale(0.98);
+}
+
+.icon {
+  position: absolute;
+  left: 20px;
+  font-size: 20px;
+}
+
+.label {
+  text-align: center;
+}

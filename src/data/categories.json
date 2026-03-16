@@ -1,0 +1,58 @@
+[
+  {
+    "id": "cat-001",
+    "name": "One Piece1",
+    "slug": "one-piece1",
+    "order": 1,
+    "isActive": true
+  },
+  {
+    "id": "cat-002",
+    "name": "Dragon Ball",
+    "slug": "dragon-ball",
+    "order": 2,
+    "isActive": true
+  },
+  {
+    "id": "cat-003",
+    "name": "Demon Slayer",
+    "slug": "demon-slayer",
+    "order": 3,
+    "isActive": true
+  },
+  {
+    "id": "cat-004",
+    "name": "Naruto",
+    "slug": "naruto",
+    "order": 4,
+    "isActive": true
+  },
+  {
+    "id": "cat-005",
+    "name": "Bleach",
+    "slug": "bleach",
+    "order": 5,
+    "isActive": true
+  },
+  {
+    "id": "cat-006",
+    "name": "Jujutsu Kaisen",
+    "slug": "jujutsu-kaisen",
+    "order": 6,
+    "isActive": true
+  },
+  {
+    "id": "cat-007",
+    "name": "Attack on Titan",
+    "slug": "attack-on-titan",
+    "order": 7,
+    "isActive": true
+  },
+  {
+    "id": "cat-008",
+    "name": "Spy x Family",
+    "slug": "spy-x-family",
+    "order": 8,
+    "isActive": true
+  }
+]

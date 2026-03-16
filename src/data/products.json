@@ -1,0 +1,542 @@
+[
+  {
+    "id": "prod-op-001",
+    "name": "Luffy Gear 5 - Sun God Nika Resin long",
+    "slug": "luffy-gear-5---sun-god-nika-resin-long",
+    "categoryId": "cat-001",
+    "price": 5500000,
+    "priceDisplay": "5m5",
+    "images": [
+      "/figures/luffy.png"
+    ],
+    "description": "Mô hình Resin cao cấp Luffy trạng thái Gear 5 Thần Mặt Trời Nika.",
+    "status": "sold_out",
+    "condition": "new_with_box",
+    "height": "42cm",
+    "order": 1,
+    "isActive": true,
+    "isFeatured": true
+  },
+  {
+    "id": "prod-op-002",
+    "name": "Zoro Wano Arc - Enma Sword",
+    "slug": "zoro-wano-enma",
+    "categoryId": "cat-001",
+    "price": 3200000,
+    "priceDisplay": "3m2",
+    "images": [
+      "/figures/luffy.png"
+    ],
+    "description": "Mô hình Zoro trang phục Wano quốc.",
+    "status": "in_stock",
+    "condition": "new_with_box",
+    "height": "32cm",
+    "order": 2,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "prod-op-003",
+    "name": "Sanji - Raid Suit Version",
+    "slug": "sanji-raid-suit",
+    "categoryId": "cat-001",
+    "price": 2800000,
+    "priceDisplay": "2m8",
+    "images": [
+      "/figures/luffy.png"
+    ],
+    "description": "Sanji trong bộ đồ Raid Suit của tộc Vinsmoke.",
+    "status": "in_stock",
+    "condition": "new_with_box",
+    "height": "30cm",
+    "order": 3,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "prod-op-004",
+    "name": "Nami - Zeus Attack",
+    "slug": "nami-zeus",
+    "categoryId": "cat-001",
+    "price": 1200000,
+    "priceDisplay": "1m2",
+    "images": [
+      "/figures/luffy.png"
+    ],
+    "description": "Nami cùng với Zeus.",
+    "status": "in_stock",
+    "condition": "new_with_box",
+    "height": "20cm",
+    "order": 4,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "prod-db-001",
+    "name": "Goku Ultra Instinct Mastered",
+    "slug": "goku-ui-mastered",
+    "categoryId": "cat-002",
+    "price": 2800000,
+    "priceDisplay": "2m8",
+    "images": [
+      "/figures/goku.png"
+    ],
+    "description": "Goku Bản Năng Vô Cực hoàn thiện.",
+    "status": "in_stock",
+    "condition": "new_with_box",
+    "height": "30cm",
+    "order": 1,
+    "isActive": true,
+    "isFeatured": true
+  },
+  {
+    "id": "prod-db-002",
+    "name": "Vegeta - Blue Evolution",
+    "slug": "vegeta-blue-evolution",
+    "categoryId": "cat-002",
+    "price": 2900000,
+    "priceDisplay": "2m9",
+    "images": [
+      "/figures/goku.png"
+    ],
+    "description": "Vegeta trạng thái Blue Evolution cực đại.",
+    "status": "in_stock",
+    "condition": "new_with_box",
+    "height": "30cm",
+    "order": 2,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "prod-db-003",
+    "name": "Trunks - Super Saiyan Sword",
+    "slug": "trunks-ssj-sword",
+    "categoryId": "cat-002",
+    "price": 1800000,
+    "priceDisplay": "1m8",
+    "images": [
+      "/figures/goku.png"
+    ],
+    "description": "Trunks tương lai cùng thanh kiếm huyền thoại.",
+    "status": "in_stock",
+    "condition": "new_with_box",
+    "height": "28cm",
+    "order": 3,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "prod-db-004",
+    "name": "Cell - Perfect Form",
+    "slug": "cell-perfect",
+    "categoryId": "cat-002",
+    "price": 3500000,
+    "priceDisplay": "3m5",
+    "images": [
+      "/figures/goku.png"
+    ],
+    "description": "Cell trạng thái hoàn hảo.",
+    "status": "in_stock",
+    "condition": "new_with_box",
+    "height": "35cm",
+    "order": 4,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "prod-ds-001",
+    "name": "Tanjiro Kamado - Hinokami Kagura",
+    "slug": "tanjiro-hinokami",
+    "categoryId": "cat-003",
+    "price": 3800000,
+    "priceDisplay": "3m8",
+    "images": [
+      "/figures/tanjiro.png"
+    ],
+    "description": "Điệu múa của Hỏa Thần.",
+    "status": "in_stock",
+    "condition": "new_with_box",
+    "height": "35cm",
+    "order": 1,
+    "isActive": true,
+    "isFeatured": true
+  },
+  {
+    "id": "prod-ds-002",
+    "name": "Nezuko - Form Demon",
+    "slug": "nezuko-demon",
+    "categoryId": "cat-003",
+    "price": 2400000,
+    "priceDisplay": "2m4",
+    "images": [
+      "/figures/tanjiro.png"
+    ],
+    "description": "Nezuko dạng quỷ chiến đấu.",
+    "status": "in_stock",
+    "condition": "new_with_box",
+    "height": "25cm",
+    "order": 2,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "prod-ds-003",
+    "name": "Giyu Tomioka - Water Pillar",
+    "slug": "giyu-water-pillar",
+    "categoryId": "cat-003",
+    "price": 3100000,
+    "priceDisplay": "3m1",
+    "images": [
+      "/figures/tanjiro.png"
+    ],
+    "description": "Thủy Trụ Giyu Tomioka.",
+    "status": "in_stock",
+    "condition": "new_with_box",
+    "height": "30cm",
+    "order": 3,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "prod-ds-004",
+    "name": "Rengoku - Flame Pillar",
+    "slug": "rengoku-flame",
+    "categoryId": "cat-003",
+    "price": 3600000,
+    "priceDisplay": "3m6",
+    "images": [
+      "/figures/tanjiro.png"
+    ],
+    "description": "Viêm Trụ Kyojuro Rengoku.",
+    "status": "in_stock",
+    "condition": "new_with_box",
+    "height": "32cm",
+    "order": 4,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "prod-nr-001",
+    "name": "Naruto Sage Mode - Six Paths",
+    "slug": "naruto-sage-6paths",
+    "categoryId": "cat-004",
+    "price": 4200000,
+    "priceDisplay": "4m2",
+    "images": [
+      "/figures/naruto.png"
+    ],
+    "description": "Naruto Lục Đạo Tiên Nhân.",
+    "status": "in_stock",
+    "condition": "new_with_box",
+    "height": "31cm",
+    "order": 1,
+    "isActive": true,
+    "isFeatured": true
+  },
+  {
+    "id": "prod-nr-002",
+    "name": "Sasuke - Rinnegan Eye",
+    "slug": "sasuke-rinnegan",
+    "categoryId": "cat-004",
+    "price": 3800000,
+    "priceDisplay": "3m8",
+    "images": [
+      "/figures/naruto.png"
+    ],
+    "description": "Sasuke thức tỉnh Rinnegan.",
+    "status": "in_stock",
+    "condition": "new_with_box",
+    "height": "30cm",
+    "order": 2,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "prod-nr-003",
+    "name": "Minato - Yellow Flash",
+    "slug": "minato-yellow-flash",
+    "categoryId": "cat-004",
+    "price": 2700000,
+    "priceDisplay": "2m7",
+    "images": [
+      "/figures/naruto.png"
+    ],
+    "description": "Tia chớp vàng Konoha - Minato Namikaze.",
+    "status": "in_stock",
+    "condition": "new_with_box",
+    "height": "28cm",
+    "order": 3,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "prod-nr-004",
+    "name": "Pain - Tendo Pain",
+    "slug": "pain-tendo",
+    "categoryId": "cat-004",
+    "price": 4500000,
+    "priceDisplay": "4m5",
+    "images": [
+      "/figures/naruto.png"
+    ],
+    "description": "Pain Thiên Đạo.",
+    "status": "in_stock",
+    "condition": "new_with_box",
+    "height": "34cm",
+    "order": 4,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "prod-bl-001",
+    "name": "Ichigo TYBW Version",
+    "slug": "ichigo-tybw",
+    "categoryId": "cat-005",
+    "price": 3900000,
+    "priceDisplay": "3m9",
+    "images": [
+      "/figures/gojo.png"
+    ],
+    "description": "Ichigo Huyết Chiến Ngàn Năm.",
+    "status": "in_stock",
+    "condition": "new_with_box",
+    "height": "32cm",
+    "order": 1,
+    "isActive": true,
+    "isFeatured": true
+  },
+  {
+    "id": "prod-bl-002",
+    "name": "Kenpachi Zaraki - Shikai",
+    "slug": "kenpachi-shikai",
+    "categoryId": "cat-005",
+    "price": 4200000,
+    "priceDisplay": "4m2",
+    "images": [
+      "/figures/gojo.png"
+    ],
+    "description": "Zaraki Kenpachi giải phóng Shikai.",
+    "status": "in_stock",
+    "condition": "new_with_box",
+    "height": "38cm",
+    "order": 2,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "prod-bl-003",
+    "name": "Toshiro Hitsugaya - Bankai",
+    "slug": "toshiro-bankai",
+    "categoryId": "cat-005",
+    "price": 2800000,
+    "priceDisplay": "2m8",
+    "images": [
+      "/figures/gojo.png"
+    ],
+    "description": "Toshiro Hitsugaya dạng Bankai hoàn thiện.",
+    "status": "in_stock",
+    "condition": "new_with_box",
+    "height": "32cm",
+    "order": 3,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "prod-bl-004",
+    "name": "Gin Ichimaru - Kamishini no Yari",
+    "slug": "gin-bankai",
+    "categoryId": "cat-005",
+    "price": 3100000,
+    "priceDisplay": "3m1",
+    "images": [
+      "/figures/gojo.png"
+    ],
+    "description": "Ichimaru Gin với chiêu thức ám sát cực nhanh.",
+    "status": "in_stock",
+    "condition": "new_with_box",
+    "height": "30cm",
+    "order": 4,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "prod-jk-001",
+    "name": "Gojo Satoru - Unlimited Void",
+    "slug": "gojo-unlimited-void",
+    "categoryId": "cat-006",
+    "price": 4500000,
+    "priceDisplay": "4m5",
+    "images": [
+      "/figures/gojo.png"
+    ],
+    "description": "Gojo Satoru thi triển Lãnh Địa.",
+    "status": "in_stock",
+    "condition": "new_with_box",
+    "height": "28cm",
+    "order": 1,
+    "isActive": true,
+    "isFeatured": true
+  },
+  {
+    "id": "prod-jk-002",
+    "name": "Megumi Fushiguro - Mahoraga",
+    "slug": "megumi-mahoraga",
+    "categoryId": "cat-006",
+    "price": 3600000,
+    "priceDisplay": "3m6",
+    "images": [
+      "/figures/gojo.png"
+    ],
+    "description": "Megumi triệu hồi Thần Tướng Mahoraga.",
+    "status": "in_stock",
+    "condition": "new_with_box",
+    "height": "30cm",
+    "order": 2,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "prod-jk-003",
+    "name": "Nobara Kugisaki - Resonance",
+    "slug": "nobara-resonance",
+    "categoryId": "cat-006",
+    "price": 1900000,
+    "priceDisplay": "1m9",
+    "images": [
+      "/figures/gojo.png"
+    ],
+    "description": "Nobara với kỹ năng Cộng Hưởng.",
+    "status": "in_stock",
+    "condition": "new_with_box",
+    "height": "22cm",
+    "order": 3,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "prod-jk-004",
+    "name": "Suguru Geto - Curse Manipulator",
+    "slug": "geto-curse",
+    "categoryId": "cat-006",
+    "price": 3200000,
+    "priceDisplay": "3m2",
+    "images": [
+      "/figures/gojo.png"
+    ],
+    "description": "Kẻ điều khiển nguyền hồn - Geto Suguru.",
+    "status": "in_stock",
+    "condition": "new_with_box",
+    "height": "30cm",
+    "order": 4,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "prod-at-001",
+    "name": "Eren Founding Titan",
+    "slug": "eren-founding",
+    "categoryId": "cat-007",
+    "price": 7500000,
+    "priceDisplay": "7m5",
+    "images": [
+      "/figures/tanjiro.png"
+    ],
+    "description": "Mô hình Titan Tổ Tiên cao cấp.",
+    "status": "in_stock",
+    "condition": "new_with_box",
+    "height": "55cm",
+    "order": 1,
+    "isActive": true,
+    "isFeatured": true
+  },
+  {
+    "id": "prod-at-002",
+    "name": "Armin Colossal Titan",
+    "slug": "armin-colossal",
+    "categoryId": "cat-007",
+    "price": 3800000,
+    "priceDisplay": "3m8",
+    "images": [
+      "/figures/tanjiro.png"
+    ],
+    "description": "Titan Đại Hình Armin.",
+    "status": "in_stock",
+    "condition": "new_with_box",
+    "height": "40cm",
+    "order": 2,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "prod-at-003",
+    "name": "Mikasa - Battle Damage",
+    "slug": "mikasa-battle",
+    "categoryId": "cat-007",
+    "price": 2600000,
+    "priceDisplay": "2m6",
+    "images": [
+      "/figures/tanjiro.png"
+    ],
+    "description": "Mikasa trong cơn thịnh nộ.",
+    "status": "in_stock",
+    "condition": "new_with_box",
+    "height": "25cm",
+    "order": 3,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "prod-sf-001",
+    "name": "Anya & Bond",
+    "slug": "anya-bond",
+    "categoryId": "cat-008",
+    "price": 1800000,
+    "priceDisplay": "1m8",
+    "images": [
+      "/figures/luffy.png"
+    ],
+    "description": "Anya cùng chó Bond.",
+    "status": "in_stock",
+    "condition": "new_with_box",
+    "height": "18cm",
+    "order": 1,
+    "isActive": true,
+    "isFeatured": true
+  },
+  {
+    "id": "prod-sf-002",
+    "name": "Yor - Assassin Mode",
+    "slug": "yor-assassin",
+    "categoryId": "cat-008",
+    "price": 2500000,
+    "priceDisplay": "2m5222",
+    "images": [
+      "/figures/luffy.png"
+    ],
+    "description": "Yor trong trang phục sát thủ.",
+    "status": "in_stock",
+    "condition": "new_with_box",
+    "height": "26cm",
+    "order": 2,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "prod-sf-003",
+    "name": "Loid - Spy Mission",
+    "slug": "loid-spy",
+    "categoryId": "cat-008",
+    "price": 2100000,
+    "priceDisplay": "2m1",
+    "images": [
+      "/figures/luffy.png"
+    ],
+    "description": "Loid Forger trang phục điệp viên.",
+    "status": "in_stock",
+    "condition": "new_with_box",
+    "height": "26cm",
+    "order": 3,
+    "isActive": true,
+    "isFeatured": false
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "shopName": "Quy_Lớn_Figures",
+  "avatar": "/uploads/99a12cd0-6ed7-4b21-bac5-f13d6cf49959.png",
+  "location": "Thanh Hùng, Cần Thơ",
+  "bio": "✨ Mô hình chính hãng, Resin cao cấp giá cực tốt ✅",
+  "zaloNumber": "0388744559",
+  "themeColor": "#8B0000",
+  "accentColor": "#D4A843",
+  "socialLinks": [
+    {
+      "platform": "instagram",
+      "url": "https://instagram.com/quylon_figures",
+      "label": "Liên hệ Instagram"
+    },
+    {
+      "platform": "facebook",
+      "url": "https://facebook.com/quylonfigures",
+      "label": "Ib mua hàng nhe <3"
+    },
+    {
+      "platform": "tiktok",
+      "url": "https://tiktok.com/@quylon_figures",
+      "label": "Quy Lớn Figures"
+    },
+    {
+      "platform": "youtube",
+      "url": "https://youtube.com/@quylonfigures",
+      "label": "Kênh Youtube"
+    },
+    {
+      "platform": "zalo",
+      "url": "https://zalo.me/0388744559",
+      "label": "Liên hệ Zalo: 0388744559"
+    }
+  ]
+}
